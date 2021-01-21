@@ -1,2 +1,2 @@
-#\WebSending/
-##Better, Easier, Faster.
+# WebSending
+### Better terminal, better description, better output. WebSending.
